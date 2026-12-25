@@ -1,0 +1,15 @@
+{
+  "name": "brightside-web",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Customer portal for Brightside Solar",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
